@@ -1,0 +1,14 @@
+{
+    "recommendations": [
+        "manuth.markdown-converter",
+        "bierner.markdown-emoji",
+        "dlyz.md-link-checker",
+        "tchayen.markdown-links",
+        "koehlma.markdown-math",
+        "bierner.markdown-mermaid",
+        "mdickin.markdown-shortcuts",
+        "darkriszty.markdown-table-prettify",
+        "davidanson.vscode-markdownlint",
+        "yzane.markdown-pdf"
+    ]
+}
